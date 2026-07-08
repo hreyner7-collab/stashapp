@@ -1,0 +1,111 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+build/
+
+# Gradle files
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Local configuration file
+local.properties
+
+# Android Studio
+*.iml
+.idea/
+.DS_Store
+
+# NDK
+obj/
+.externalNativeBuild/
+.cxx/
+
+# IntelliJ
+*.iws
+*.ipr
+
+# Keystore files
+*.jks
+*.keystore
+keystore.properties
+keystore-password-SAVE-THEN-DELETE.txt
+keystore-base64-SAVE-THEN-DELETE.txt
+
+# Google Services
+google-services.json
+
+# Secrets and credentials
+*.env
+credentials.json
+
+# OS generated files
+Thumbs.db
+.DS_Store
+ehthumbs.db
+Desktop.ini
+
+# Captures (Android Studio)
+captures/
+
+# Log files
+*.log
+node_modules/
+.worktrees/
+
+# Superpowers visual-companion server artifacts (per-session local state)
+.superpowers/
+
+# Claude Code per-machine local state (the shared .claude/ config stays tracked)
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+
+# AUTOSECRET GUARDS
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+*.pfx
+*.keystore
+*.jks
+*.p8
+credentials*
+*credential*
+*secret*
+*token*
+*apikey*
+*api_key*
+*password*
+*passwd*
+service-account*
+*_secrets*
+node_modules/
+.next/
+out/
+dist/
+build/
+target/
+.gradle/
+.venv/
+venv/
+__pycache__/
+.idea/
+.vscode/
+.claude/
+*.log
